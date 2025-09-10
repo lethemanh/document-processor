@@ -2,6 +2,10 @@
 
 A comprehensive document processing application that allows users to upload various document types, extract data, create embeddings, and interact with processed content using AI. The application features a robust backend with asynchronous job processing and a modern React frontend.
 
+## Demo
+
+[![](https://youtu.be/2bKFfopVvn8)](https://youtu.be/2bKFfopVvn8)
+
 ## Features
 
 - **Multi-format Document Upload**: Support for PDF, PNG, JPEG, SVG, CSV, TXT files
