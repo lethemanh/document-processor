@@ -4,7 +4,7 @@ A comprehensive document processing application that allows users to upload vari
 
 ## Demo
 
-[![](https://youtu.be/2bKFfopVvn8)](https://youtu.be/2bKFfopVvn8)
+https://youtu.be/2bKFfopVvn8
 
 ## Features
 
